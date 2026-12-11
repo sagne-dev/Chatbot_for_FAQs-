@@ -32,13 +32,25 @@ the user's question to the most similar FAQ.
 ```powershell
 python -m venv .venv
 .venv\Scripts\activate
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 python app.py          # open http://127.0.0.1:5000
 python cli.py --debug  # terminal chat with scores
 pytest -q              # tests
 ```
 
 On first run NLTK downloads its small `stopwords` corpus. If that's not possible, a built-in list is used.
+
+## Deploy (Railway)
+
+The repo is ready for [Railway](https://railway.com):
+
+- `requirements.txt` – production dependencies (includes `gunicorn`); `requirements-dev.txt` adds `pytest`
+- `.python-version` – Python 3.12
+- `railway.json` – start command (`gunicorn app:app --bind 0.0.0.0:$PORT`) and health check on `/healthz`
+
+In Railway: **New Project → Deploy from GitHub repo →** pick this repo, wait for the build, then
+open the service's **Settings → Networking → Generate Domain** to get a public URL.
+Every push to `main` redeploys automatically.
 
 ## API
 

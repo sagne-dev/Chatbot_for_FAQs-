@@ -62,3 +62,4 @@ def test_api():
     assert r.get_json()["matched_question"] == "How do I return a product?"
     assert client.get("/api/faqs").status_code == 200
     assert client.get("/").status_code == 200
+    assert client.get("/healthz").get_json() == {"status": "ok"}
