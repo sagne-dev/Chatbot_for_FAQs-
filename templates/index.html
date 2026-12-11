@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ topic }} – FAQ Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Browse FAQs</h2>
+      <div id="faq-list" class="faq-list">Loading…</div>
+    </aside>
+
+    <main class="chat">
+      <header class="chat-header">
+        <div class="avatar">🤖</div>
+        <div>
+          <h1>{{ topic }} Assistant</h1>
+          <span class="status">● Online · answers from our FAQ</span>
+        </div>
+      </header>
+
+      <section id="messages" class="messages" aria-live="polite"></section>
+
+      <div id="quick" class="quick"></div>
+
+      <form id="chat-form" class="composer" autocomplete="off">
+        <input id="input" type="text" placeholder="Ask a question, e.g. “where is my package?”" maxlength="500" required>
+        <button type="submit" aria-label="Send">➤</button>
+      </form>
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='chat.js') }}"></script>
+</body>
+</html>

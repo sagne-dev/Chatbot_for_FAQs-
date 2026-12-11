@@ -1,0 +1,45 @@
+# FAQ Chatbot (NLTK + TF-IDF cosine similarity)
+
+A chatbot that answers questions about a (fictional) online store, **ShopEase**, by matching
+the user's question to the most similar FAQ.
+
+## How it works
+
+1. **FAQ collection** – `data/faqs.json` holds 32 FAQs in 8 categories (orders, shipping, returns,
+   payments, discounts, account, products, support). Each FAQ has a canonical question, a few
+   paraphrase *variants* and an answer. Edit this file to use your own topic.
+2. **Preprocessing (NLTK)** – `faqbot/preprocess.py`
+   - lowercase, strip URLs/emails/punctuation, expand contractions (`can't`, `doesnt` → `not`)
+   - tokenize with NLTK's `TreebankWordTokenizer`
+   - remove NLTK English stopwords (keeping meaningful ones like *not*, *free*, *without*)
+   - stem with NLTK's `SnowballStemmer`
+   - normalise domain synonyms (*parcel → package*, *coupon → promo*, *delivery → shipping*, ...)
+3. **Matching** – `faqbot/matcher.py`
+   - word-level TF-IDF (uni- and bi-grams) on preprocessed tokens
+   - character-level TF-IDF (3–5-grams) on cleaned text, so typos still match (`pasword`, `ordr`)
+   - score = 0.6 × word cosine + 0.4 × char cosine; an FAQ's score is its best-matching phrasing
+   - the score is multiplied by *vocabulary coverage* (share of query words the FAQs know), so
+     off-topic questions don't match by accident
+   - small-talk intents (hi / thanks / bye / who are you) are handled with regex patterns
+   - below the threshold (0.30) the bot says it doesn't know and suggests the closest questions
+4. **Chat UI** – Flask app (`app.py`) with a chat window, match-confidence badges, clickable
+   suggestions and a sidebar to browse all FAQs. There's also a terminal version (`cli.py`).
+
+## Run it
+
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python app.py          # open http://127.0.0.1:5000
+python cli.py --debug  # terminal chat with scores
+pytest -q              # tests
+```
+
+On first run NLTK downloads its small `stopwords` corpus. If that's not possible, a built-in list is used.
+
+## API
+
+- `POST /api/chat` `{"message": "where is my parcel"}` →
+  `{"answer": ..., "matched_question": ..., "category": ..., "score": 0.83, "intent": "faq", "suggestions": [...]}`
+- `GET /api/faqs` → all FAQ questions grouped by category

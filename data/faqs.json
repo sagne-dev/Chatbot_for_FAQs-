@@ -1,0 +1,197 @@
+{
+  "topic": "ShopEase Online Store",
+  "faqs": [
+    {
+      "category": "Orders",
+      "question": "How do I place an order?",
+      "variants": ["How can I buy something?", "What are the steps to purchase a product?", "How to order an item"],
+      "answer": "Browse to the product you want, choose a size/colour if needed, click \"Add to Cart\", then open your cart and click \"Checkout\". Enter your shipping details and payment method, review the order and click \"Place Order\". You'll get a confirmation email right away."
+    },
+    {
+      "category": "Orders",
+      "question": "How can I track my order?",
+      "variants": ["Where is my package?", "Where is my order?", "Is there a tracking number for my shipment?", "Check order status"],
+      "answer": "Once your order ships, we email you a tracking number. You can also go to My Account > Orders and click \"Track\" next to any order to see its live delivery status."
+    },
+    {
+      "category": "Orders",
+      "question": "Can I cancel my order?",
+      "variants": ["How do I cancel a purchase?", "I want to cancel what I ordered", "Cancel order after placing it"],
+      "answer": "Yes. Orders can be cancelled free of charge within 1 hour of placing them from My Account > Orders > Cancel. After that the order may already be packed; contact support and we'll do our best, otherwise you can return it once it arrives."
+    },
+    {
+      "category": "Orders",
+      "question": "Can I change or modify my order after placing it?",
+      "variants": ["How do I edit my order?", "Change the items in my order", "Update shipping address on an existing order"],
+      "answer": "You can edit items or the shipping address within 1 hour of ordering from My Account > Orders > Edit. After that window, please contact our support team and we'll check whether the order can still be changed."
+    },
+    {
+      "category": "Orders",
+      "question": "Do I need an account to place an order?",
+      "variants": ["Can I checkout as a guest?", "Is registration required to buy?", "Guest checkout", "Can I order without an account?"],
+      "answer": "No, guest checkout is available. However, creating a free account lets you track orders, save addresses, view your order history and earn reward points."
+    },
+    {
+      "category": "Shipping",
+      "question": "How long does shipping take?",
+      "variants": ["When will my order arrive?", "What is the delivery time?", "How many days for delivery?", "Shipping time estimate"],
+      "answer": "Standard shipping takes 3-5 business days, Express shipping takes 1-2 business days, and Same-Day delivery is available in selected cities for orders placed before 12 PM."
+    },
+    {
+      "category": "Shipping",
+      "question": "How much does shipping cost?",
+      "variants": ["What are the delivery charges?", "Is shipping free?", "Shipping fees", "Do you offer free delivery?"],
+      "answer": "Standard shipping is FREE on orders over $50; otherwise it costs $4.99. Express shipping is $9.99 and Same-Day delivery is $14.99."
+    },
+    {
+      "category": "Shipping",
+      "question": "Do you ship internationally?",
+      "variants": ["Can you deliver to other countries?", "Do you ship abroad?", "International delivery", "Which countries do you ship to?"],
+      "answer": "Yes, we ship to over 60 countries. International shipping usually takes 7-14 business days. Costs and any customs duties are shown at checkout before you pay."
+    },
+    {
+      "category": "Shipping",
+      "question": "What should I do if my package is lost or damaged?",
+      "variants": ["My item arrived broken", "I never received my package", "Package damaged in delivery", "Order missing"],
+      "answer": "Sorry about that! Contact support within 7 days of the expected delivery date with your order number (and photos if damaged). We'll send a free replacement or issue a full refund."
+    },
+    {
+      "category": "Returns",
+      "question": "What is your return policy?",
+      "variants": ["Can I return an item?", "How many days do I have to return a product?", "Return window"],
+      "answer": "You can return most items within 30 days of delivery as long as they are unused and in their original packaging. Final-sale items, underwear and opened personal-care products cannot be returned."
+    },
+    {
+      "category": "Returns",
+      "question": "How do I return a product?",
+      "variants": ["What is the return process?", "Steps to send an item back", "How to start a return"],
+      "answer": "Go to My Account > Orders, select the item and click \"Return\". Choose a reason, print the prepaid return label, pack the item and drop it off at any partner courier location."
+    },
+    {
+      "category": "Returns",
+      "question": "When will I get my refund?",
+      "variants": ["How long does a refund take?", "I haven't received my refund yet", "Refund processing time", "When do I get my money back?"],
+      "answer": "Once we receive and inspect your return (usually 2-3 days after it arrives), we issue the refund to your original payment method. Banks typically take 5-10 business days to show it on your statement."
+    },
+    {
+      "category": "Returns",
+      "question": "Can I exchange an item for a different size or colour?",
+      "variants": ["How do I swap a product?", "Exchange for another size", "Wrong size, can I exchange it?"],
+      "answer": "Yes! Start a return from My Account > Orders and choose \"Exchange\" instead of \"Refund\". Pick the new size or colour and we'll ship it as soon as your original item is scanned by the courier."
+    },
+    {
+      "category": "Returns",
+      "question": "Are returns free?",
+      "variants": ["Do I have to pay for return shipping?", "Cost of returning an item", "Is there a return fee?"],
+      "answer": "Returns are free for domestic orders using our prepaid label. For international orders a $7.99 return shipping fee is deducted from the refund."
+    },
+    {
+      "category": "Payments",
+      "question": "What payment methods do you accept?",
+      "variants": ["How can I pay?", "Do you take PayPal?", "Can I pay with a credit card?", "Accepted payment options"],
+      "answer": "We accept Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay and ShopEase gift cards. Cash on delivery is available in selected regions."
+    },
+    {
+      "category": "Payments",
+      "question": "Is it safe to use my credit card on your website?",
+      "variants": ["Is my payment information secure?", "Is your checkout secure?", "Do you store my card details?"],
+      "answer": "Yes. Our checkout uses 256-bit SSL encryption and all payments are processed by PCI-DSS compliant providers. We never store your full card number on our servers."
+    },
+    {
+      "category": "Payments",
+      "question": "Can I pay in installments?",
+      "variants": ["Do you offer buy now pay later?", "Monthly payment plan", "Split my payment"],
+      "answer": "Yes, for orders over $100 you can choose \"Pay in 4\" at checkout to split the total into 4 interest-free payments every two weeks."
+    },
+    {
+      "category": "Payments",
+      "question": "Why was my payment declined?",
+      "variants": ["My card isn't working", "Payment failed", "Transaction was rejected"],
+      "answer": "Payments are usually declined because of a billing address mismatch, insufficient funds, or your bank's fraud protection. Double-check your details, try another method, or contact your bank to approve the transaction."
+    },
+    {
+      "category": "Discounts",
+      "question": "How do I use a promo code?",
+      "variants": ["Where do I enter a coupon?", "Apply discount code", "How to redeem a voucher"],
+      "answer": "On the checkout page, enter your code in the \"Promo code\" box and click \"Apply\". The discount will show in your order summary. Only one promo code can be used per order."
+    },
+    {
+      "category": "Discounts",
+      "question": "Why is my promo code not working?",
+      "variants": ["Coupon code invalid", "Discount code isn't applying", "My voucher was rejected"],
+      "answer": "Check that the code hasn't expired, is typed exactly as shown (codes are case-sensitive), and that your cart meets the minimum spend. Some codes exclude sale items or specific brands."
+    },
+    {
+      "category": "Discounts",
+      "question": "Do you have a loyalty or rewards program?",
+      "variants": ["How do reward points work?", "Do I earn points when I shop?", "Membership benefits"],
+      "answer": "Yes! ShopEase Rewards is free to join. You earn 1 point per $1 spent, and every 100 points gives you $5 off. Members also get early access to sales and a birthday discount."
+    },
+    {
+      "category": "Discounts",
+      "question": "Do you offer student discounts?",
+      "variants": ["Is there a discount for students?", "Student deal", "Student offer"],
+      "answer": "Yes, verified students get 10% off all full-price items. Verify your student status once through My Account > Student Discount and the discount applies automatically."
+    },
+    {
+      "category": "Account",
+      "question": "How do I reset my password?",
+      "variants": ["I forgot my password", "Can't log in to my account", "Change my password"],
+      "answer": "Click \"Sign In\" then \"Forgot password?\". Enter your email address and we'll send you a reset link that is valid for 30 minutes."
+    },
+    {
+      "category": "Account",
+      "question": "How do I create an account?",
+      "variants": ["How do I sign up?", "Register a new account", "Make an account"],
+      "answer": "Click \"Sign In\" at the top of the page and choose \"Create account\". Enter your name, email and a password, or sign up instantly with Google or Apple."
+    },
+    {
+      "category": "Account",
+      "question": "How do I delete my account?",
+      "variants": ["Close my account", "Remove my personal data", "Deactivate account"],
+      "answer": "Go to My Account > Settings > Privacy and click \"Delete account\". Your account and personal data will be permanently removed within 30 days. Pending orders and refunds must be completed first."
+    },
+    {
+      "category": "Account",
+      "question": "How do I unsubscribe from marketing emails?",
+      "variants": ["Stop sending me newsletters", "Opt out of promotional emails", "Too many emails"],
+      "answer": "Click \"Unsubscribe\" at the bottom of any marketing email, or go to My Account > Settings > Notifications and turn off email marketing. Order-related emails will still be sent."
+    },
+    {
+      "category": "Products",
+      "question": "How do I know which size to choose?",
+      "variants": ["Is there a size guide?", "What size should I buy?", "Sizing chart"],
+      "answer": "Every clothing and shoe page has a \"Size Guide\" link under the size selector with detailed measurements. If you're between sizes we generally recommend sizing up."
+    },
+    {
+      "category": "Products",
+      "question": "When will an out of stock item be available again?",
+      "variants": ["Product is sold out", "Will you restock this item?", "Notify me when back in stock"],
+      "answer": "Click \"Notify me\" on the product page and we'll email you as soon as it's back in stock. Most popular items are restocked within 2-4 weeks."
+    },
+    {
+      "category": "Products",
+      "question": "Do your products come with a warranty?",
+      "variants": ["Is there a guarantee?", "Warranty on electronics", "My product stopped working"],
+      "answer": "Electronics and appliances include the manufacturer's warranty (usually 1-2 years). All other products are covered by our 90-day quality guarantee against manufacturing defects."
+    },
+    {
+      "category": "Products",
+      "question": "Do you sell gift cards?",
+      "variants": ["Can I buy a gift voucher?", "Gift card options", "Send a gift card to a friend"],
+      "answer": "Yes! Digital gift cards from $10 to $500 can be emailed instantly or scheduled for a specific date. Gift cards never expire and can be used on any product."
+    },
+    {
+      "category": "Support",
+      "question": "How can I contact customer service?",
+      "variants": ["What is your phone number?", "How do I talk to a human?", "Customer support email", "Speak to an agent"],
+      "answer": "You can reach us 24/7 via live chat on our website, by email at support@shopease.example, or by phone at 1-800-555-0199 (Mon-Sat, 8 AM - 8 PM)."
+    },
+    {
+      "category": "Support",
+      "question": "Do you have a physical store?",
+      "variants": ["Where are your shops located?", "Can I visit a store in person?", "Store locations"],
+      "answer": "ShopEase is online-only, which helps us keep prices low. However, you can pick up orders at over 2,000 partner pickup points - choose \"Pickup\" at checkout to see locations near you."
+    }
+  ]
+}
