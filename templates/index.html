@@ -529,6 +529,13 @@ body{
   const form = document.getElementById('composer');
   const input = document.getElementById('q');
   const menu = document.getElementById('menu');
+
+  // Short placeholder on the phone (compact) layout; same query as the compact CSS block.
+  const fullPlaceholder = input.placeholder;
+  const compact = window.matchMedia('(max-width:599px), (max-height:599px) and (max-width:1180px)');
+  const syncPlaceholder = () => { input.placeholder = compact.matches ? 'Ask anything...' : fullPlaceholder; };
+  syncPlaceholder();
+  compact.addEventListener('change', syncPlaceholder);
   const model = document.getElementById('model');
   const topics = document.getElementById('topics');
 
