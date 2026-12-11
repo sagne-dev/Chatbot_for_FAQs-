@@ -1,43 +1,27 @@
 """Text preprocessing with NLTK: cleaning, tokenizing, stopword removal, stemming.
 
-Only NLTK components that need no large data downloads are used (Treebank tokenizer,
-Snowball stemmer). The small stopwords corpus is downloaded on first run; if that is
-not possible a built-in stopword list is used instead.
+Only NLTK components that need no data downloads are used (Treebank tokenizer, Snowball
+stemmer). NLTK's English stopwords list is bundled in ``stopwords_en.txt`` so the app works
+offline and on read-only/serverless hosts such as Vercel.
 """
 from __future__ import annotations
 
 import re
 from functools import lru_cache
+from pathlib import Path
 
-import nltk
 from nltk.stem.snowball import SnowballStemmer
 from nltk.tokenize import TreebankWordTokenizer
 
-_FALLBACK_STOPWORDS = {
-    "i", "me", "my", "myself", "we", "our", "ours", "you", "your", "yours", "he", "him", "his",
-    "she", "her", "it", "its", "they", "them", "their", "this", "that", "these", "those", "am",
-    "is", "are", "was", "were", "be", "been", "being", "have", "has", "had", "do", "does", "did",
-    "a", "an", "the", "and", "but", "if", "or", "because", "as", "until", "while", "of", "at",
-    "by", "for", "with", "about", "to", "from", "in", "on", "up", "out", "then", "so", "than",
-    "too", "very", "s", "t", "will", "just", "should", "now", "there", "here", "all", "any",
-    "some", "such", "only", "own", "same", "into", "over", "again", "further", "once", "both",
-    "each", "few", "more", "most", "other", "who", "whom", "would", "could", "u", "ur", "pls",
-    "please", "want", "need", "like", "get", "got",
-}
+_STOPWORDS_FILE = Path(__file__).with_name("stopwords_en.txt")
+# A few chat-specific filler words on top of NLTK's list.
+_EXTRA_STOPWORDS = {"u", "ur", "pls", "please", "want", "need", "like", "get", "got", "would", "could"}
 
 
 def _load_stopwords() -> set[str]:
-    try:
-        from nltk.corpus import stopwords
-        try:
-            words = set(stopwords.words("english"))
-        except LookupError:
-            nltk.download("stopwords", quiet=True)
-            words = set(stopwords.words("english"))
-        # A few chat-specific filler words on top of NLTK's list.
-        return words | {"u", "ur", "pls", "please", "want", "need", "like", "get", "got", "would", "could"}
-    except Exception:
-        return set(_FALLBACK_STOPWORDS)
+    lines = _STOPWORDS_FILE.read_text(encoding="utf-8").splitlines()
+    words = {w.strip() for w in lines if w.strip() and not w.startswith("#")}
+    return words | _EXTRA_STOPWORDS
 
 
 # Words that carry meaning in FAQ questions and must NOT be treated as stopwords.

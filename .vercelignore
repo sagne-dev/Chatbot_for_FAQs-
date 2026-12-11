@@ -1,0 +1,8 @@
+# Not needed at runtime on Vercel (keeps the function bundle small).
+# Do NOT ignore templates/, data/ or faqbot/ - the app reads them.
+.venv/
+tests/
+cli.py
+railway.json
+requirements-dev.txt
+*.md

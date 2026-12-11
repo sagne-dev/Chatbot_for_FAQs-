@@ -11,7 +11,7 @@ the user's question to the most similar FAQ.
 2. **Preprocessing (NLTK)** – `faqbot/preprocess.py`
    - lowercase, strip URLs/emails/punctuation, expand contractions (`can't`, `doesnt` → `not`)
    - tokenize with NLTK's `TreebankWordTokenizer`
-   - remove NLTK English stopwords (keeping meaningful ones like *not*, *free*, *without*)
+   - remove NLTK English stopwords, bundled in `faqbot/stopwords_en.txt` (keeping meaningful ones like *not*, *free*, *without*)
    - stem with NLTK's `SnowballStemmer`
    - normalise domain synonyms (*parcel → package*, *coupon → promo*, *delivery → shipping*, ...)
 3. **Matching** – `faqbot/matcher.py`
@@ -38,7 +38,18 @@ python cli.py --debug  # terminal chat with scores
 pytest -q              # tests
 ```
 
-On first run NLTK downloads its small `stopwords` corpus. If that's not possible, a built-in list is used.
+NLTK's English stopwords list is bundled in `faqbot/stopwords_en.txt`, so nothing is downloaded at runtime.
+
+## Deploy (Vercel)
+
+Vercel runs the Flask app as a serverless function with no extra config: it finds the `app`
+object in `app.py`, installs `requirements.txt` and uses Python 3.12 from `.python-version`.
+`.vercelignore` keeps tests and dev files out of the bundle.
+
+In Vercel: **Add New → Project →** import this GitHub repo **→ Deploy**. Leave Framework Preset,
+Build Command and Output Directory on their defaults. Every push to `main` redeploys automatically.
+
+The first request after the app has been idle takes a few seconds (cold start).
 
 ## Deploy (Railway)
 
