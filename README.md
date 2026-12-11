@@ -1,6 +1,6 @@
 # FAQ Chatbot (NLTK + TF-IDF cosine similarity)
 
-A chatbot that answers questions about a (fictional) online store, **ShopEase**, by matching
+A chatbot that answers questions about a (fictional) online store, **yeneRedat**, by matching
 the user's question to the most similar FAQ.
 
 ## How it works

@@ -1,5 +1,5 @@
 {
-  "topic": "ShopEase Online Store",
+  "topic": "yeneRedat Online Store",
   "faqs": [
     {
       "category": "Orders",
@@ -89,7 +89,7 @@
       "category": "Payments",
       "question": "What payment methods do you accept?",
       "variants": ["How can I pay?", "Do you take PayPal?", "Can I pay with a credit card?", "Accepted payment options"],
-      "answer": "We accept Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay and ShopEase gift cards. Cash on delivery is available in selected regions."
+      "answer": "We accept Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay and yeneRedat gift cards. Cash on delivery is available in selected regions."
     },
     {
       "category": "Payments",
@@ -125,7 +125,7 @@
       "category": "Discounts",
       "question": "Do you have a loyalty or rewards program?",
       "variants": ["How do reward points work?", "Do I earn points when I shop?", "Membership benefits"],
-      "answer": "Yes! ShopEase Rewards is free to join. You earn 1 point per $1 spent, and every 100 points gives you $5 off. Members also get early access to sales and a birthday discount."
+      "answer": "Yes! yeneRedat Rewards is free to join. You earn 1 point per $1 spent, and every 100 points gives you $5 off. Members also get early access to sales and a birthday discount."
     },
     {
       "category": "Discounts",
@@ -185,13 +185,13 @@
       "category": "Support",
       "question": "How can I contact customer service?",
       "variants": ["What is your phone number?", "How do I talk to a human?", "Customer support email", "Speak to an agent"],
-      "answer": "You can reach us 24/7 via live chat on our website, by email at support@shopease.example, or by phone at 1-800-555-0199 (Mon-Sat, 8 AM - 8 PM)."
+      "answer": "You can reach us 24/7 via live chat on our website, by email at support@yeneredat.example, or by phone at 1-800-555-0199 (Mon-Sat, 8 AM - 8 PM)."
     },
     {
       "category": "Support",
       "question": "Do you have a physical store?",
       "variants": ["Where are your shops located?", "Can I visit a store in person?", "Store locations"],
-      "answer": "ShopEase is online-only, which helps us keep prices low. However, you can pick up orders at over 2,000 partner pickup points - choose \"Pickup\" at checkout to see locations near you."
+      "answer": "yeneRedat is online-only, which helps us keep prices low. However, you can pick up orders at over 2,000 partner pickup points - choose \"Pickup\" at checkout to see locations near you."
     }
   ]
 }

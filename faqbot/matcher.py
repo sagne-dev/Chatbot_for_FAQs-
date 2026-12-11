@@ -26,7 +26,7 @@ SMALL_TALK = [
     (re.compile(r"^(bye|goodbye|see you|see ya|that s all|thats all)\b"),
      ["Goodbye! Have a great day. 👋", "Bye! Come back any time."]),
     (re.compile(r"\b(who|what) are you\b|\byour name\b|\bare you a (bot|robot|human)\b"),
-     ["I'm the ShopEase FAQ assistant, a bot that finds answers from our help centre."]),
+     ["I'm the yeneRedat FAQ assistant, a bot that finds answers from our help centre."]),
 ]
 
 
@@ -143,7 +143,7 @@ class FAQMatcher:
         suggestions = [faq["question"] for faq, s in ranked[:3] if s > 0.1]
         msg = "Sorry, I couldn't find a good answer to that. 🤔"
         msg += " Did you mean one of these?" if suggestions else \
-            " Try rephrasing, or contact support at support@shopease.example."
+            " Try rephrasing, or contact support at support@yeneredat.example."
         return MatchResult(answer=msg, score=best_score, intent="fallback", suggestions=suggestions)
 
     def categories(self) -> dict[str, list[str]]:
