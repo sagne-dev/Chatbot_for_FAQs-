@@ -22,8 +22,10 @@ the user's question to the most similar FAQ.
      off-topic questions don't match by accident
    - small-talk intents (hi / thanks / bye / who are you) are handled with regex patterns
    - below the threshold (0.30) the bot says it doesn't know and suggests the closest questions
-4. **Chat UI** – Flask app (`app.py`) with a chat window, match-confidence badges, clickable
-   suggestions and a sidebar to browse all FAQs. There's also a terminal version (`cli.py`).
+4. **Chat UI** – Flask app (`app.py`) serving a single self-contained page (`templates/index.html`):
+   full-screen video hero with a glass composer card, match-confidence badges, clickable
+   suggestions, an "All topics" popover to browse every FAQ, and responsive desktop / tablet / phone
+   layouts. There's also a terminal version (`cli.py`).
 
 ## Run it
 

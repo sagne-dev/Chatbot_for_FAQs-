@@ -9,7 +9,12 @@ bot = FAQMatcher()
 
 @app.get("/")
 def index():
-    return render_template("index.html", topic=bot.topic)
+    return render_template(
+        "index.html",
+        topic=bot.topic,
+        faq_count=len(bot.faqs),
+        category_count=len(bot.categories()),
+    )
 
 
 @app.post("/api/chat")
